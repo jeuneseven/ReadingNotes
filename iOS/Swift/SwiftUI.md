@@ -528,3 +528,10 @@
 
 
 ## How to create multi-line editable text with TextEditor
+
+
+
+## How to let users select a color with ColorPicker
+
+
+
