@@ -544,3 +544,7 @@
 
 
 ## How to show a Map view
+
+
+
+## How to show annotations in a Map view
