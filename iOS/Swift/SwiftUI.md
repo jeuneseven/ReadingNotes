@@ -548,3 +548,7 @@
 
 
 ## How to show annotations in a Map view
+
+
+
+## How to open web links in Safari
