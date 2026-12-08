@@ -552,3 +552,7 @@
 
 
 ## How to open web links in Safari
+
+
+
+## How to let the user select multiple dates
