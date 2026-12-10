@@ -556,3 +556,7 @@
 
 
 ## How to let the user select multiple dates
+
+
+
+## How to hide the label of a Picker, Stepper, Toggle, and more using labelsHidden()
