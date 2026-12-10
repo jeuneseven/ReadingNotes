@@ -160,6 +160,7 @@
 
 ## Why does Swift have two range operators?
 
+- ..< is the half-open range that specifies “up to but excluding” and ... is the closed range operator that specifies “up to and including”, can use a one-sided range to say “give me 1 to the end of the array”, e.g "1..."
 - ranges are great for counting through specific values, but they are also helpful for reading groups of items from arrays
 
 ### Reference
