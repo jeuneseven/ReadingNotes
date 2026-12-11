@@ -560,3 +560,7 @@
 
 
 ## How to hide the label of a Picker, Stepper, Toggle, and more using labelsHidden()
+
+
+
+## How to make buttons that repeat their action when pressed
