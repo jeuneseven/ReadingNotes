@@ -170,7 +170,7 @@
 # Looping
 ## Why does Swift use underscores with loops?
 
-
+- sometimes you don’t actually need the value that is currently being read, which is where the underscore comes in: Swift will recognize you don’t actually need the variable, and won’t make the temporary constant for you
 
 ## When should you use a while loop?
 
