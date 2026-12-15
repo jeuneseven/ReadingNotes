@@ -174,11 +174,12 @@
 
 ## When should you use a while loop?
 
-
+- for loops are generally used with finite sequences: we loop through the numbers 1 through 10, or through the items in an array
+- while loops can loop until any arbitrary condition becomes false, which allows them until we tell them to stop, we can keep the loop going around until we’re ready to exit
 
 ## When should you use a repeat loop?
 
-
+- repeat: similar to a while loop except it will always run its loop body at least once
 
 ## Why would you want to exit a loop?
 
