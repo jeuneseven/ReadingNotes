@@ -183,7 +183,7 @@
 
 ## Why would you want to exit a loop?
 
-
+- Swift’s break keyword lets us exit a loop immediately, regardless of what kind of loop we’re talking about
 
 ## Why does Swift have labeled statements?
 
