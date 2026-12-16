@@ -187,7 +187,7 @@
 
 ## Why does Swift have labeled statements?
 
-
+- Swift’s labeled statements allow us to name certain parts of our code, and it’s most commonly used for breaking out of nested loops
 
 ## When to use break and when to use continue
 
