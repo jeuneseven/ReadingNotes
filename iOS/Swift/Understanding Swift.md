@@ -191,7 +191,8 @@
 
 ## When to use break and when to use continue
 
-
+- When we use continue we’re saying “I’m done with the current run of this loop” – Swift will skip the rest of the loop body, and go to the next item in the loop. But when we say break we’re saying “I’m done with this loop altogether, so get out completely.” That means Swift will skip the remainder of the body loop, but also skip any other loop items that were still to come
+- like break, you can use continue with labeled statements if you want
 
 ## Why would you want to make an infinite loop?
 
