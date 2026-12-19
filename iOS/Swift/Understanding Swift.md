@@ -196,7 +196,12 @@
 
 ## Why would you want to make an infinite loop?
 
+when your app launches it needs to repeat a series of instructions until it’s told to stop:
 
+- Check for any user input
+- Run any code you need
+- Redraw the screen
+- Repeat
 
 # Functions
 ## What code should be put in a function?
