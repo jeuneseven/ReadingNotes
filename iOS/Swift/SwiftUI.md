@@ -572,3 +572,7 @@
 
 
 ## How to use rich text editing with TextView and AttributedString
+
+
+
+# Responding to events: Shortcuts, rotations, and appearance
