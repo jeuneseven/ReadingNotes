@@ -577,3 +577,7 @@
 
 # Responding to events: Shortcuts, rotations, and appearance
 ## How to detect when your app moves to the background or foreground with scenePhase
+
+
+
+## How to respond to view lifecycle events: onAppear() and onDisappear()
