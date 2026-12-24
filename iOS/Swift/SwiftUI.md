@@ -581,3 +581,7 @@
 
 
 ## How to respond to view lifecycle events: onAppear() and onDisappear()
+
+
+
+## How to add keyboard shortcuts using keyboardShortcut()
