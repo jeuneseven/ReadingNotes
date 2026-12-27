@@ -596,3 +596,7 @@
 
 
 
+## How to add an AppDelegate to a SwiftUI app
+
+
+
