@@ -600,3 +600,7 @@
 
 
 
+## How to detect device rotation
+
+
+
