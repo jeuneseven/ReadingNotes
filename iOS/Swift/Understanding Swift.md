@@ -206,9 +206,11 @@ when your app launches it needs to repeat a series of instructions until it’s 
 # Functions
 ## What code should be put in a function?
 
-- The most common time is when you want the same functionality in many places. Using a function here means you can change one piece of code and have everywhere that uses your function get updated
+There are three times you’ll want to create your own functions:
+
+- when you want the same functionality in many places. Using a function here means you can change one piece of code and have everywhere that uses your function get updated
 - Functions are also useful for breaking up code. If you have one long function it can be hard to follow everything that’s going on, but if you break it up into three or four smaller functions then it becomes easier to follow
-- The last reason is more advanced: Swift lets us build new functions out of existing functions, which is a technique called function composition. By splitting your work into multiple small functions, function composition lets us build big functions by combining those small functions in various ways, a bit like Lego bricks.
+- Swift lets us build new functions out of existing functions, which is a technique called function composition. By splitting your work into multiple small functions, function composition lets us build big functions by combining those small functions in various ways, a bit like Lego bricks.
 
 ## How many parameters should a function accept?
 
