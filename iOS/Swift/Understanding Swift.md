@@ -214,7 +214,7 @@ There are three times you’ll want to create your own functions:
 
 ## How many parameters should a function accept?
 
-
+- when a function takes many parameters – perhaps six or more, you need to start asking whether that function is perhaps doing a bit too much work
 
 ## When is the return keyword not needed in a Swift function?
 
