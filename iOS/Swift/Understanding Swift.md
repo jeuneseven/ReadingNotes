@@ -218,7 +218,10 @@ There are three times you’ll want to create your own functions:
 
 ## When is the return keyword not needed in a Swift function?
 
-
+- use the return keyword to send back values from functions
+- Swift lets us skip using the return keyword when we have only one expression in our function
+    - when our code can be boiled down to a single value, such as true, false, “Hello”, or 19, we call that an expression
+    - when we’re performing actions such as creating variables, starting a loop, or checking a condition, then we call that a statement
 
 ## How can you return two or more values from a function?
 
